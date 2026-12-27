@@ -6,7 +6,7 @@ Site estático, sem build: basta abrir o `index.html` no navegador. Publicado pe
 
 ## Links
 
-- Cardápio: https://espetinhos-house.goomer.app/
+- Cardápio: https://espetinhos-house.goomer.app/?utm_source=site (o `utm_source=site` marca as visitas vindas do site nas estatísticas)
 - WhatsApp: +55 11 95868-4017 (link `wa.me/5511958684017`)
 - Instagram: https://www.instagram.com/espetinhohouse/
 - Facebook: https://www.facebook.com/espetinhohouse/
