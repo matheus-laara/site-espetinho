@@ -18,4 +18,5 @@ Para mudar algum deles, edite o `href` correspondente no `index.html`.
 ## Visual
 
 - Logo: `img/logo.png` (recortada da arte original, com fundo transparente)
+- Ícone da aba: `favicon.ico` e `img/favicon-32.png`, `img/icon-192.png`, `img/apple-touch-icon.png` (gerados a partir da logo)
 - Cores tiradas da logo, definidas no topo do `style.css`: amarelo `#f8cb00`, vermelho `#9a0000`, creme `#f6f1cb` e preto
