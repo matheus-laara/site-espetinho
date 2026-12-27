@@ -10,7 +10,7 @@ Site estático, sem build: basta abrir o `index.html` no navegador. Publicado pe
 - WhatsApp: +55 11 95868-4017 (link `wa.me/5511958684017`)
 - Instagram: https://www.instagram.com/espetinhohouse/
 - Facebook: https://www.facebook.com/espetinhohouse/
-- Avaliação no Google: link provisório de busca do Google (trocar pelo link `g.page/r/.../review` do Perfil da Empresa no Google)
+- Avaliação no Google: https://share.google/TeivD6KxoNIlSgz2y (link de compartilhar o perfil; provisório até ter o link de "Pedir avaliações", formato `g.page/r/.../review`)
 
 A página também informa que fazemos entregas pelos apps Keeta e 99Food.
 
