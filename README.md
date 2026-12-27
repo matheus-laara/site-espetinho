@@ -20,10 +20,10 @@ Delivery por aplicativo (botões no quadro amarelo):
 
 Para mudar algum deles, edite o `href` correspondente no `index.html`.
 
-## Endereço (rodapé)
+## Endereço
 
 Av. Maria Coelho Aguiar, 1500 - Jardim São Luís, São Paulo - SP, 05805-000.
-O botão "Ver no mapa" abre uma busca no Google Maps pelo nome + endereço.
+Botão "Ver no Mapa" (abaixo de "Avalie no Google"): abre uma busca no Google Maps pelo nome + endereço.
 
 ## Visual
 

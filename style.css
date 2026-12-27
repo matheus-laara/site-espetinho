@@ -124,6 +124,7 @@ body {
   background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
 }
 .btn-facebook { --accent: #1877f2; }
+.btn-map { --accent: #ea4335; }
 .btn-google { --accent: #fff; }
 .btn-google .icon svg { width: 24px; height: 24px; }
 .stars {
@@ -189,48 +190,7 @@ body {
   font-size: 0.8rem;
 }
 
-.address {
-  font-style: normal;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: var(--black);
-}
-
-.map-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 40px;
-  margin-top: 12px;
-  padding: 8px 18px;
-  border-radius: 999px;
-  background: var(--black);
-  color: var(--cream);
-  border: 2px solid var(--black);
-  box-shadow: 3px 3px 0 var(--red);
-  font-weight: 700;
-  font-size: 0.9rem;
-  text-decoration: none;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
-}
-
-.map-btn svg { width: 18px; height: 18px; fill: var(--yellow); }
-
-.map-btn:hover,
-.map-btn:focus-visible {
-  transform: translate(-1px, -1px);
-  border-color: var(--yellow);
-  box-shadow: 4px 4px 0 var(--red);
-  outline: none;
-}
-
-.map-btn:active {
-  transform: translate(2px, 2px);
-  box-shadow: 1px 1px 0 var(--red);
-}
-
-.copy { margin-top: 20px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .btn, .delivery-apps a, .map-btn { transition: none; }
+  .btn, .delivery-apps a { transition: none; }
 }
