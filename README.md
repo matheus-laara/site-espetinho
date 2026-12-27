@@ -14,3 +14,8 @@ Site estático, sem build: basta abrir o `index.html` no navegador. Publicado pe
 A página também informa que fazemos entregas pelos apps Keeta e 99Food.
 
 Para mudar algum deles, edite o `href` correspondente no `index.html`.
+
+## Visual
+
+- Logo: `img/logo.png` (recortada da arte original, com fundo transparente)
+- Cores tiradas da logo, definidas no topo do `style.css`: amarelo `#f8cb00`, vermelho `#9a0000`, creme `#f6f1cb` e preto
