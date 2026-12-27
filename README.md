@@ -2,12 +2,12 @@
 
 Página inicial com links para o cardápio digital (Goomer), WhatsApp e Instagram.
 
-Site estático: basta abrir o `index.html` no navegador. Não precisa de build.
+Site estático, sem build: basta abrir o `index.html` no navegador. Publicado pelo GitHub Pages a partir da branch `main`.
 
-## Como configurar os links
+## Links
 
-No `index.html`, troque:
+- Cardápio: https://espetinhos-house.goomer.app/
+- WhatsApp: +55 11 95868-4017 (link `wa.me/5511958684017`)
+- Instagram: https://www.instagram.com/espetinhohouse/
 
-- `https://SEU-CARDAPIO.goomer.app` pela URL do cardápio no Goomer
-- `5500000000000` (no link `wa.me`) pelo número do WhatsApp com DDI + DDD, só dígitos (ex.: `5511987654321`)
-- `SEU_USUARIO` (no link do Instagram) pelo @ do perfil, sem o `@`
+Para mudar algum deles, edite o `href` correspondente no `index.html`.
