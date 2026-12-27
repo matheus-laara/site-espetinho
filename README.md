@@ -12,7 +12,11 @@ Site estático, sem build: basta abrir o `index.html` no navegador. Publicado pe
 - Facebook: https://www.facebook.com/espetinhohouse/
 - Avaliação no Google: https://share.google/TeivD6KxoNIlSgz2y (link de compartilhar o perfil; provisório até ter o link de "Pedir avaliações", formato `g.page/r/.../review`)
 
-A página também informa que fazemos entregas pelos apps Keeta e 99Food.
+Delivery por aplicativo (botões no quadro amarelo):
+
+- iFood: https://www.ifood.com.br/delivery/sao-paulo-sp/espetinhos-house-jardim-sao-luis/2a8cb60c-64b7-4b15-a91f-3a2026c47124
+- 99Food: link oficial `br-pax.onelink.me/MQTu?...` (abre o app 99 no celular; no computador leva à loja de apps)
+- Keeta: removido até haver link oficial
 
 Para mudar algum deles, edite o `href` correspondente no `index.html`.
 
