@@ -115,6 +115,38 @@ h1 {
   background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
 }
 
+.btn-facebook { --accent: #1877f2; }
+
+.delivery {
+  margin-top: 28px;
+  padding: 18px 20px;
+  border-radius: var(--radius);
+  border: 1px dashed rgba(255, 122, 26, 0.45);
+  background: rgba(255, 122, 26, 0.06);
+}
+
+.delivery-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.delivery-apps {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.delivery-apps li {
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
 .footer {
   margin-top: 36px;
   color: var(--muted);

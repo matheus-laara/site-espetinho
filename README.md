@@ -9,5 +9,8 @@ Site estático, sem build: basta abrir o `index.html` no navegador. Publicado pe
 - Cardápio: https://espetinhos-house.goomer.app/
 - WhatsApp: +55 11 95868-4017 (link `wa.me/5511958684017`)
 - Instagram: https://www.instagram.com/espetinhohouse/
+- Facebook: https://www.facebook.com/espetinhohouse/
+
+A página também informa que fazemos entregas pelos apps Keeta e 99Food.
 
 Para mudar algum deles, edite o `href` correspondente no `index.html`.
