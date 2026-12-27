@@ -124,6 +124,14 @@ body {
   background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
 }
 .btn-facebook { --accent: #1877f2; }
+.btn-google { --accent: #fff; }
+.btn-google .icon svg { width: 24px; height: 24px; }
+.stars {
+  color: var(--yellow);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-left: 4px;
+}
 
 .delivery {
   margin-top: 28px;
